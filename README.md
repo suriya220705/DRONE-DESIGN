@@ -30,4 +30,4 @@ Baseline max equivalent stress: about 60 MPa.
 Full design details and results: see `Drone design document .docx`.
 
 ## Author
-Suriya, Aeronautical Engineering student
+JAYASURIYA M , Aeronautical Engineering student
